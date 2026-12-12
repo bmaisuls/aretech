@@ -10,7 +10,8 @@ Corporate website for **Arete Tech Development Ltd.**, served with GitHub Pages 
 | `assets/styles.css` | Compiled Tailwind CSS (committed, so Pages needs no build step) |
 | `src/input.css` | Tailwind source |
 | `CNAME` | Custom domain for GitHub Pages |
-| `favicon.svg` | Browser tab icon |
+| `favicon-*.png`, `apple-touch-icon.png` | Browser tab / home-screen icons |
+| `assets/logo*.png`, `assets/og-image.png` | Logo files and social-sharing image |
 
 ## Editing
 
