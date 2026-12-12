@@ -21,4 +21,5 @@ Corporate website for **Arete Tech Development Ltd.**, served with GitHub Pages 
    npm install
    npm run build
    ```
+   (`npm run build` also stamps a content hash on CSS/image URLs so browsers never show a stale cached version.)
 3. Commit and push to `main`. GitHub Pages republishes within a minute or two.

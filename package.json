@@ -3,7 +3,7 @@
   "private": true,
   "description": "Corporate website for Arete Tech Development Ltd. (aretech.dev)",
   "scripts": {
-    "build": "tailwindcss -i ./src/input.css -o ./assets/styles.css --minify",
+    "build": "tailwindcss -i ./src/input.css -o ./assets/styles.css --minify && node scripts/stamp.js",
     "watch": "tailwindcss -i ./src/input.css -o ./assets/styles.css --watch"
   },
   "devDependencies": {
